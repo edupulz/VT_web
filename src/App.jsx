@@ -2,7 +2,6 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
-import FloatingWhatsApp from './components/FloatingWhatsApp';
 import VijayanTechChatbot from './components/chatbot/VijayanTechChatbot';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
@@ -43,7 +42,6 @@ export default function App() {
           </Routes>
         </main>
         <Footer />
-        <FloatingWhatsApp />
         <VijayanTechChatbot />
       </div>
     </BrowserRouter>

@@ -16,6 +16,7 @@ import {
 import PageHead from '../components/PageHead';
 import PageHeroBackground from '../components/PageHeroBackground';
 import ActionButton from '../components/ActionButton';
+import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import { SERVICES } from '../data/services';
 
 const CONTACT_API_URL = import.meta.env.VITE_CONTACT_API_URL || '/api/contact.php';
@@ -842,6 +843,7 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+      <FloatingWhatsApp />
     </>
   );
 }
