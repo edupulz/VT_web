@@ -9,6 +9,26 @@ import Icon from '../components/Icon';
 import ActionButton from '../components/ActionButton';
 import { PRODUCT_PAGES } from '../data/productPages';
 
+function renderAnswerWithLinks(answer) {
+  const parts = answer.split(/(https?:\/\/[^\s]+)/g);
+  return parts.map((part, index) => {
+    if (/^https?:\/\/[^\s]+$/.test(part)) {
+      return (
+        <a
+          key={`${part}-${index}`}
+          href={part}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#2563EB] hover:text-[#1D4ED8] underline underline-offset-2 font-medium"
+        >
+          {part}
+        </a>
+      );
+    }
+    return part;
+  });
+}
+
 export default function ProductDetailPage() {
   const { slug } = useParams();
   const [openFaq, setOpenFaq] = useState(0);
@@ -66,6 +86,35 @@ export default function ProductDetailPage() {
           </div>
         </div>
       </section>
+
+      {page.heroBanner && (
+        <section className="bg-[#F7F9FC] border-b border-[#E4E7EC] py-8 sm:py-10">
+          <div className="max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-12">
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+              <div className="max-w-2xl space-y-1.5">
+                <p className="eyebrow-label">{page.heroBanner.eyebrow}</p>
+                <h2 className="font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101828]">
+                  {page.heroBanner.title}
+                </h2>
+                <p className="text-sm sm:text-base text-[#667085] leading-relaxed">
+                  {page.heroBanner.description}
+                </p>
+              </div>
+
+              <div className="shrink-0">
+                <ActionButton
+                  href={page.heroBanner.linkUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-3.5 text-sm sm:text-base"
+                >
+                  {page.heroBanner.linkLabel}
+                </ActionButton>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* 02. Product Overview */}
       <section className="py-20 sm:py-28 bg-white">
@@ -290,7 +339,7 @@ export default function ProductDetailPage() {
                   </button>
                   {isOpen && (
                     <p className="pb-5 text-sm sm:text-base text-[#667085] leading-relaxed">
-                      {faq.answer}
+                      {renderAnswerWithLinks(faq.answer)}
                     </p>
                   )}
                 </div>

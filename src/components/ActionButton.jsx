@@ -4,6 +4,8 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 export default function ActionButton({
   to,
   href,
+  target,
+  rel,
   onClick,
   type = 'button',
   variant = 'primary',
@@ -63,7 +65,7 @@ export default function ActionButton({
 
   if (href) {
     return (
-      <a href={href} onClick={onClick} className={classes}>
+      <a href={href} target={target} rel={rel} onClick={onClick} className={classes}>
         {content}
       </a>
     );

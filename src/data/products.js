@@ -9,7 +9,7 @@ import domainTrackerImg from '../assets/images/product-domain-tracker.jpg';
 export const PRODUCTS = [
   {
     slug: 'school-erp',
-    title: 'School ERP',
+    title: 'School ERP [eduPulz]',
     image: schoolErpImg,
     to: '/products/school-erp',
   },

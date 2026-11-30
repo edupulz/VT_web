@@ -58,7 +58,7 @@ import domainTracker06Img from '../assets/images/modules/domain-tracker-06-repor
 
 export const PRODUCT_PAGES = {
   'school-erp': {
-    eyebrow: 'School ERP',
+    eyebrow: 'School ERP [eduPulz]',
     metaTitle: 'School ERP Software | Vijayan Tech',
     metaDescription:
       'Simplify school administration with School ERP software. Manage admissions, attendance, examinations, fees, staff, and parent communication in one integrated platform.',
@@ -72,6 +72,14 @@ export const PRODUCT_PAGES = {
       secondaryCta: 'Explore Features',
       image: schoolErpImg,
       imageAlt: 'Students arriving at a modern school campus',
+    },
+    heroBanner: {
+      eyebrow: 'Dedicated School ERP Platform',
+      title: 'Explore EduPulz — Our Live School ERP Solution',
+      description:
+        'Discover our dedicated School ERP platform built to simplify admissions, attendance, fees, examinations, and parent communication.',
+      linkLabel: 'Visit Website',
+      linkUrl: 'https://edupulz.com/',
     },
     overview: {
       heading: 'One Platform. Every School Operation.',
@@ -256,42 +264,42 @@ export const PRODUCT_PAGES = {
       ],
     },
     faqs: {
-      heading: 'Everything You Need to Know About School ERP.',
+      heading: 'Frequently Asked Questions – eduPulz School ERP.',
       items: [
         {
-          question: 'What is School ERP software?',
+          question: 'What is eduPulz School ERP software?',
           answer:
-            'School ERP is a digital platform that helps educational institutions manage student administration, academic activities, finances, staff records, and communication through one centralised system.',
+            'eduPulz is a smart School ERP software designed to simplify school administration and academic management. It integrates student admissions, attendance, examinations, fee management, staff administration and parent communication into one centralised platform.',
         },
         {
-          question: 'Who can use School ERP?',
+          question: 'Who can use eduPulz School ERP?',
           answer:
-            'School administrators, principals, teachers, office staff, students, and parents can access relevant features according to their assigned permissions.',
+            'eduPulz is designed for school administrators, principals, teachers, office staff, students and parents. Each user can access relevant features and information based on their assigned roles and permissions.',
         },
         {
-          question: 'Can School ERP manage student admissions?',
+          question: 'How does eduPulz simplify student and admission management?',
           answer:
-            'Yes. It helps schools maintain student registration details, admission records, and student profiles.',
+            'eduPulz helps schools manage student registrations, admission records and student profiles efficiently. It also helps maintain organised student information for easier administration.',
         },
         {
-          question: 'Can the software manage examinations and results?',
+          question: 'Can eduPulz manage attendance, examinations and student results?',
           answer:
-            'Yes. The examination module supports exam scheduling, marks entry, and student result management.',
+            'Yes. eduPulz supports student attendance tracking, examination scheduling, marks entry and result management, helping schools organise important academic activities.',
         },
         {
-          question: 'Does School ERP support fee management?',
+          question: 'Does eduPulz support school fee and staff management?',
           answer:
-            'Yes. Schools can organise fee structures, track payments, and maintain fee collection records.',
+            'Yes. eduPulz helps schools manage fee structures, track payments, maintain collection records and organise staff information, attendance and leave records through its available modules.',
         },
         {
-          question: 'Can parents access school updates?',
+          question: 'Can parents access student information through the eduPulz mobile app?',
           answer:
-            'Yes. Parent-facing functionality can provide relevant student information and school notifications through supported access channels.',
+            'Yes. eduPulz provides mobile app access for supported users, helping parents stay updated with relevant student information and school notifications.',
         },
         {
-          question: 'How can we know whether School ERP is suitable for our school?',
+          question: 'How can we book a free demo of eduPulz School ERP?',
           answer:
-            "You can request a product demonstration to explore the available modules and understand how the platform can support your institution's requirements.",
+            "You can contact the Vijayantech team or eduPulz team https://edupulz.com/ to book a free product demonstration. Explore the available features and discover how eduPulz can simplify your school's daily operations.",
         },
       ],
     },
