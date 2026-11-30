@@ -36,16 +36,41 @@ export default function Navbar() {
   const [openDropdown, setOpenDropdown] = useState(null);
   const [mobileExpanded, setMobileExpanded] = useState(null);
   const [scrolled, setScrolled] = useState(false);
+  const [hiddenPath, setHiddenPath] = useState(null);
   const navRef = useRef(null);
+  const lastScrollYRef = useRef(0);
   const { pathname, hash } = useLocation();
+  const hidden = hiddenPath === pathname;
 
   useEffect(() => {
+    lastScrollYRef.current = Math.max(window.scrollY, 0);
+
     const onScroll = () => {
-      setScrolled(window.scrollY > 12);
+      const currentY = Math.max(window.scrollY, 0);
+      setScrolled(currentY > 12);
+
+      if (mobileOpen || currentY <= 80) {
+        setHiddenPath(null);
+        lastScrollYRef.current = currentY;
+        return;
+      }
+
+      const delta = currentY - lastScrollYRef.current;
+      if (Math.abs(delta) < 6) return;
+
+      if (delta > 0) {
+        setHiddenPath(pathname);
+        setOpenDropdown(null);
+      } else {
+        setHiddenPath(null);
+      }
+
+      lastScrollYRef.current = currentY;
     };
+
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  }, [mobileOpen, pathname]);
 
   useEffect(() => {
     const onKeyDown = (e) => {
@@ -84,7 +109,7 @@ export default function Navbar() {
       ref={navRef}
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-md border-b border-[#E4E7EC] ${
         scrolled ? 'shadow-[0_1px_12px_rgba(16,24,40,0.05)]' : ''
-      }`}
+      } ${hidden ? '-translate-y-full' : 'translate-y-0'}`}
     >
       <div className="max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-12 h-[92px] flex items-center justify-between">
         <Link
