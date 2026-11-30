@@ -560,7 +560,7 @@ export default function VijayanTechChatbot() {
             aria-expanded={isOpen}
             aria-controls="vijayantech-chatbot-window"
             aria-label={isOpen ? 'Close VijayanTech chatbot' : 'Open VijayanTech chatbot'}
-            className="relative flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#2563EB] hover:bg-[#101828] text-white shadow-[0_10px_28px_rgba(37,99,235,0.35)] hover:shadow-[0_14px_32px_rgba(16,24,40,0.28)] transition-all duration-200 hover:scale-105 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#101828] focus-visible:ring-offset-2 cursor-pointer"
+            className="relative flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-black hover:bg-[#1E293B] text-white shadow-[0_10px_28px_rgba(16,24,40,0.35)] hover:shadow-[0_14px_32px_rgba(16,24,40,0.45)] transition-all duration-200 hover:scale-105 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#101828] focus-visible:ring-offset-2 cursor-pointer"
           >
             {isOpen ? (
               <X className="w-6 h-6" aria-hidden="true" />
