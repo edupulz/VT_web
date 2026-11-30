@@ -122,3 +122,77 @@
 .animate-whatsapp-pulse {
   animation: whatsapp-pulse 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
 }
+
+@keyframes chatbot-window-in {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes chatbot-step-in {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-chatbot-window-in {
+  animation: chatbot-window-in 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-chatbot-step-in {
+  animation: chatbot-step-in 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.chatbot-scroll-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.chatbot-scroll-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes robot-float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-1.5px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(0.5px) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-1.5px) rotate(3deg);
+  }
+}
+
+@keyframes robot-blink {
+  0%, 44%, 48%, 92%, 96%, 100% {
+    transform: scaleY(1);
+  }
+  46%, 94% {
+    transform: scaleY(0.12);
+  }
+}
+
+.animate-robot-float {
+  animation: robot-float 3.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-robot-blink {
+  animation: robot-blink 4.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}

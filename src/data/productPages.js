@@ -1,6 +1,7 @@
 import schoolErpImg from '../assets/images/product-school-erp.jpg';
 import schoolErpWhyImg from '../assets/images/product-why-school-erp.jpg';
 import epoojaImg from '../assets/images/product-epooja.jpg';
+import epoojaWhyImg from '../assets/images/product-why-epooja.jpg';
 import einvoiceImg from '../assets/images/product-einvoice.jpg';
 import einvoiceWhyImg from '../assets/images/product-why-einvoice.jpg';
 import loadTrackerImg from '../assets/images/product-load-tracker.jpg';
@@ -19,7 +20,7 @@ import schoolErp04Img from '../assets/images/modules/school-erp-04-fees.jpg';
 import schoolErp05Img from '../assets/images/modules/school-erp-05-staff-hr.jpg';
 import schoolErp06Img from '../assets/images/modules/school-erp-06-parent-comm.jpg';
 import epooja01Img from '../assets/images/modules/epooja-01-seva.jpg';
-import epooja02Img from '../assets/images/modules/epooja-02-online-booking.jpg';
+import epooja02Img from '../assets/images/modules/epooja-02-online-booking.webp';
 import epooja03Img from '../assets/images/modules/epooja-03-devotee.jpg';
 import epooja04Img from '../assets/images/modules/epooja-04-schedule.jpg';
 import epooja05Img from '../assets/images/modules/epooja-05-payment.jpg';
@@ -317,7 +318,7 @@ export const PRODUCT_PAGES = {
       primaryCta: 'Request a Free Demo',
       secondaryCta: 'Explore Features',
       image: epoojaImg,
-      imageAlt: 'Traditional brass temple oil lamps, marigold and jasmine garlands',
+      imageAlt: 'Hindu diya, Muslim crescent lantern, and Christian cross candle together with a booking app — representing multi-faith religious service booking',
     },
     overview: {
       heading: 'A Smarter Way to Manage Temple Pooja Services.',
@@ -463,8 +464,8 @@ export const PRODUCT_PAGES = {
       heading: 'Connecting Tradition with Digital Convenience.',
       description:
         'Religious services deserve a booking experience that is simple, accessible, and well organised. ePooja Booking combines essential reservation and administration tools to support the evolving needs of temples and devotees.',
-      image: epoojaImg,
-      imageAlt: 'Traditional temple pooja lamps and floral offerings',
+      image: epoojaWhyImg,
+      imageAlt: 'Event coordinator organizing digital reservations on a tablet in a bright reception space',
       items: [
         {
           title: 'Devotee-Centred Experience',

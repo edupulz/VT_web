@@ -14,7 +14,7 @@ export default function FloatingWhatsApp({
   const href = `https://wa.me/${sanitizedNumber}?text=${encodeURIComponent(message)}`;
 
   return (
-    <div className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40">
+    <div className="fixed bottom-20 right-5 sm:bottom-24 sm:right-6 z-40">
       <div className="relative group flex items-center">
         {/* Soft attention pulse halo */}
         <span
